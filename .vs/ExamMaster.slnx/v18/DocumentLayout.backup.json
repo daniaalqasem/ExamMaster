@@ -1,0 +1,457 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\models\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\models\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\views\\home\\exampage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\views\\home\\exampage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\views\\home\\result.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\views\\home\\result.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\exammaster.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\exammaster.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\exammaster.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\exammaster.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|c:\\users\\bisan\\desktop\\exammaster\\exammaster\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74C5E3A5-5824-5458-C103-37B8A9590849}|ExamMaster\\ExamMaster.csproj|solutionrelative:exammaster\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "favicon.ico - Icon [32x32, 32 bit, BMP]",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "ExamMaster\\wwwroot\\favicon.ico",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\favicon.ico - Icon [32x32, 32 bit, BMP]",
+              "RelativeToolTip": "ExamMaster\\wwwroot\\favicon.ico - Icon [32x32, 32 bit, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-04-07T15:16:57.587Z",
+              "EditorCaption": " - Icon [32x32, 32 bit, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ExamMaster\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\index.html",
+              "RelativeToolTip": "ExamMaster\\wwwroot\\index.html",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-07T12:07:39.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ExamMaster\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:15:17.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ExamMaster\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ExamMaster\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-06T12:12:28.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AnswerOption.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\AnswerOption.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Models\\AnswerOption.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\AnswerOption.cs",
+              "RelativeToolTip": "ExamMaster\\Models\\AnswerOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:29:41.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExamResult.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\ExamResult.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Models\\ExamResult.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\ExamResult.cs",
+              "RelativeToolTip": "ExamMaster\\Models\\ExamResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:30:26.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Models\\Question.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\Question.cs",
+              "RelativeToolTip": "ExamMaster\\Models\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:31:10.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ExamMaster\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ExamMaster\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-05T15:00:16.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:36:30.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T11:20:14.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Program.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Program.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Program.cs",
+              "RelativeToolTip": "ExamMaster\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:36:41.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExamPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\ExamPage.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Views\\Home\\ExamPage.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\ExamPage.cshtml",
+              "RelativeToolTip": "ExamMaster\\Views\\Home\\ExamPage.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T13:28:47.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "ExamMaster\\Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T12:38:25.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ExamMaster\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:33:57.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Result.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Result.cshtml.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Views\\Home\\Result.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Result.cshtml.cs",
+              "RelativeToolTip": "ExamMaster\\Views\\Home\\Result.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:56:40.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ExamMaster\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T17:57:30.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:43:56.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ExamMaster\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T12:09:26.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_StatusMessage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T12:37:05.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T11:32:05.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:32:05.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "ExamMaster\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T11:20:37.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ExamMaster\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ExamMaster\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T14:31:15.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ExamMaster",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\ExamMaster.csproj",
+              "RelativeDocumentMoniker": "ExamMaster\\ExamMaster.csproj",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\ExamMaster.csproj",
+              "RelativeToolTip": "ExamMaster\\ExamMaster.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T14:31:14.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ExamMaster\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ExamMaster\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:23:52.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExamMaster.csproj",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\ExamMaster.csproj",
+              "RelativeDocumentMoniker": "ExamMaster\\ExamMaster.csproj",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\ExamMaster.csproj",
+              "RelativeToolTip": "ExamMaster\\ExamMaster.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T13:34:21.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\appsettings.json",
+              "RelativeDocumentMoniker": "ExamMaster\\appsettings.json",
+              "ToolTip": "C:\\Users\\Bisan\\Desktop\\ExamMaster\\ExamMaster\\appsettings.json",
+              "RelativeToolTip": "ExamMaster\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T13:36:59.591Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

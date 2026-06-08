@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>الاختبار</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            direction: rtl;
+            padding: 20px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px;
+        }
+
+        .correct {
+            background: green;
+            color: white;
+        }
+
+        .wrong {
+            background: red;
+            color: white;
+        }
+
+        .result-box {
+            margin-top: 30px;
+            border: 2px solid black;
+            padding: 20px;
+            width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>الاختبار</h1>
+
+    <!-- بحث + ترتيب -->
+    <input type="text" id="searchBox" placeholder="ابحث...">
+    <select id="sortBox">
+        <option value="">افتراضي</option>
+        <option value="asc">تصاعدي</option>
+        <option value="desc">تنازلي</option>
+    </select>
+    <button onclick="applyFilter()">بحث</button>
+
+    <div id="questions"></div>
+
+    <!-- أزرار -->
+    <button onclick="prevPage()">السابق</button>
+    <button onclick="nextPage()">التالي</button>
+    <button onclick="submitExam()">إرسال</button>
+
+    <div class="result-box">
+        النتيجة: <span id="result">0</span>
+    </div>
+
+    <script src="./js/site.js"></script>
+
+</body>
+</html>

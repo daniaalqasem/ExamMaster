@@ -1,0 +1,66 @@
+﻿@model List<ExamMaster.Models.Question>
+
+<div class="container">
+    <h1>الاختبار الإلكتروني الشامل</h1>
+
+    <!-- نموذج البحث + ترتيب يظهر فقط في الصفحة الأولى -->
+    @if (ViewBag.PageNumber == 1)
+    {
+        <form method="get" asp-action="ExamPage">
+            <input type="hidden" name="pageNumber" value="@ViewBag.PageNumber" />
+            <input type="text" name="search" placeholder="ابحث عن سؤال أو خيار..." value="@ViewBag.Search" />
+            <select name="sortOrder">
+                <option value="" selected="@(ViewBag.SortOrder == "" ? "selected" : null)">ترتيب افتراضي</option>
+                <option value="asc" selected="@(ViewBag.SortOrder == "asc" ? "selected" : null)">تصاعدي</option>
+                <option value="desc" selected="@(ViewBag.SortOrder == "desc" ? "selected" : null)">تنازلي</option>
+            </select>
+            <button type="submit" class="bt">بحث</button>
+        </form>
+    }
+
+    <!-- نموذج الإجابات -->
+    <form method="post" asp-controller="Home" asp-action="SaveAnswers">
+        <input type="hidden" name="pageNumber" value="@ViewBag.PageNumber" />
+        <input type="hidden" name="search" value="@ViewBag.Search" />
+        <input type="hidden" name="sortOrder" value="@ViewBag.SortOrder" />
+
+        @for (int i = 0; i < Model.Count; i++)
+        {
+            var q = Model[i];
+            <div class="Question">
+                <h3>@q.Text</h3>
+                @foreach (var option in q.Options)
+                {
+                    bool isChecked = ViewBag.SavedAnswers.ContainsKey(q.Id) &&
+                    ViewBag.SavedAnswers[q.Id] == option.Id;
+
+                    <label class="option">
+                        <input type="radio" name="answers[@q.Id]" value="@option.Id" @(isChecked ? "checked" : "") />
+                        <span>@option.Text</span>
+                    </label>
+                }
+            </div>
+        }
+
+        <div style="text-align:center; margin-top:40px;">
+            <button type="submit" class="bt">
+                @(ViewBag.PageNumber < ViewBag.TotalPages ? "التالي" : "إرسال الإجابات")
+            </button>
+        </div>
+    </form>
+
+    <!-- التنقل بين الصفحات -->
+    <div class="pagination" style="text-align:center; margin-top:20px;">
+        @if (ViewBag.PageNumber > 1)
+        {
+            <a href="@Url.Action("ExamPage", new { pageNumber = ViewBag.PageNumber - 1, search = ViewBag.Search, sortOrder = ViewBag.SortOrder })">السابق</a>
+        }
+
+        <span>صفحة @ViewBag.PageNumber من @ViewBag.TotalPages</span>
+
+        @if (ViewBag.PageNumber < ViewBag.TotalPages)
+        {
+            <a href="@Url.Action("ExamPage", new { pageNumber = ViewBag.PageNumber + 1, search = ViewBag.Search, sortOrder = ViewBag.SortOrder })">التالي</a>
+        }
+    </div>
+</div>

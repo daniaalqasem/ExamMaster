@@ -1,0 +1,32 @@
+﻿@model List<ExamMaster.Models.Question>
+
+<div class="container">
+    <h1 style="text-align:center;">نتيجة الاختبار النهائية</h1>
+
+    @foreach (var q in Model)
+    {
+        <div class="Question">
+            <h3>@q.Text</h3>
+            @foreach (var option in q.Options)
+            {
+                string css = "";
+                if (ViewBag.SelectedAnswers.ContainsKey(q.Id))
+                {
+                    int selected = ViewBag.SelectedAnswers[q.Id];
+                    if (option.Id == q.CorrectOptionId)
+                        css = "correct";
+                    else if (option.Id == selected)
+                        css = "wrong";
+                }
+
+                <label class="option @css">
+                    <span>@option.Text</span>
+                </label>
+            }
+        </div>
+    }
+
+    <div class="result">
+        <h2>النتيجة: @ViewBag.Score %</h2>
+    </div>
+</div>
